@@ -1,160 +1,96 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#5935a5">
-<title>GISTAKIDS | Entertainment Meets Education</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#5728a5">
+<title>GISTAKIDS — Imagine. Explore. Discover.</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#fffaf0;color:#292344}
-header{background:#5935a5;color:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:26px;font-weight:900}
-nav{display:flex;gap:13px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:13px;font-weight:bold}
-.
-.
-.hero {
-  position: relative;
-  background-color: #5935a5;
-  background-image:
-    linear-gradient(
-      rgba(35,13,77,0.18),
-      rgba(35,13,77,0.28)
-    ),
-    url("./gistakids-hero.jpg");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  min-height: 540px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 50px 18px;
-  color: white;
-  text-align: center;
-}
-
-.btn{display:inline-block;border:0;border-radius:25px;padding:14px 24px;background:#ffcf36;color:#39206f;font-weight:bold;margin:15px 5px 0;text-decoration:none;cursor:pointer}
-section{padding:42px 6%;text-align:center}
-section h2{font-size:28px;color:#5935a5;margin-bottom:12px}
-.intro{color:#655e78;margin-bottom:25px;line-height:1.6}
-.learning{background:#e8f8ee}
-.learning h2{color:#167344}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;margin-top:22px}
-.card{background:white;padding:20px 12px;border-radius:18px;box-shadow:0 4px 15px #34205b18}
-.card h3{margin:9px 0;color:#5935a5}
-.card p{font-size:13px;color:#655e78;line-height:1.5}
-.emoji{font-size:48px}
-.age{display:inline-block;background:#fff;padding:12px 18px;border-radius:14px;margin:6px;font-weight:bold;color:#5935a5}
-.characters .card{border-bottom:4px solid #ffcf36}
-.episode{background:#fff0c2;border-radius:20px;padding:25px;margin-top:20px}
-footer{background:#30204f;color:white;text-align:center;padding:28px 15px;line-height:2}
-footer a{color:#ffcf36;text-decoration:none}
+:root{--purple:#5728a5;--deep:#28104e;--gold:#ffc83d;--pink:#ff6eae;--teal:#36c6c1;--green:#21965d;--ink:#251b3e;--cream:#fffaf0;--shadow:0 12px 30px #29104e18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:20;background:#fffdf9ed;backdrop-filter:blur(12px);box-shadow:0 3px 18px #29104e12;padding:10px clamp(14px,4vw,52px);display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:8px;font-weight:1000;font-size:clamp(21px,3vw,30px);letter-spacing:-1px;color:var(--purple)}.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(140deg,#ffc83d,#ff7e9f 50%,#7652dc);display:grid;place-items:center;font-size:24px;box-shadow:0 5px 12px #5728a533}.nav{display:flex;align-items:center;gap:5px;overflow-x:auto}.nav button{border:0;background:transparent;color:#38245d;padding:10px 13px;border-radius:22px;font-weight:800;white-space:nowrap}.nav button:hover,.nav button.active{background:#eee5ff;color:var(--purple)}.parent-btn,.primary{border:0;border-radius:999px;background:linear-gradient(135deg,#6f36d4,#4d1b9d);color:#fff;font-weight:900;padding:13px 20px;box-shadow:0 5px 0 #35116f}.menu-toggle{display:none;border:0;background:#f0e8ff;border-radius:12px;padding:10px;color:var(--purple)}
+.hero{position:relative;isolation:isolate;min-height:600px;display:grid;place-items:center;text-align:center;padding:66px 18px 58px;color:white;background:linear-gradient(180deg,#142a4a30,#24104e68),url('https://gistakidsofficial.github.io/gistakids-website/gistakids-hero.jpg') center 43%/cover no-repeat}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 12% 20%,#ffdb5c66 0 5%,transparent 15%),radial-gradient(circle at 88% 18%,#fff8 0 3%,transparent 13%),linear-gradient(0deg,#26104e55,transparent 55%)}.hero-inner{max-width:920px;text-shadow:0 3px 12px #26104e88}.eyebrow{display:inline-block;background:#fff1c9;color:#56259d;border-radius:999px;padding:8px 15px;font-weight:900;text-shadow:none}.hero h1{font-size:clamp(42px,8vw,82px);line-height:.98;margin:18px 0 12px;font-weight:1000;letter-spacing:-2px;text-shadow:0 5px 0 #4b1988,0 10px 24px #16082e99}.hero h1 span{color:#ffdc50}.hero p{font-size:clamp(17px,2.5vw,23px);font-weight:750;line-height:1.5;margin:12px auto;max-width:700px}.hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin-top:25px}.gold-btn,.glass-btn{border:0;border-radius:999px;padding:15px 23px;font-weight:950;font-size:16px;box-shadow:0 5px 0 #29104e55}.gold-btn{background:linear-gradient(#ffe777,#ffb91d);color:#35165f}.glass-btn{background:#ffffffeb;color:#54249b}.hero-note{font-size:13px!important;margin-top:20px!important}
+.section{padding:54px clamp(16px,4vw,55px);position:relative}.section-heading{text-align:center;margin:0 auto 28px;max-width:760px}.kicker{color:#a34d13;text-transform:uppercase;letter-spacing:1.5px;font-size:12px;font-weight:950}.section h2{font-size:clamp(28px,4vw,42px);color:var(--purple);margin:8px 0 10px;line-height:1.1}.section-heading p{color:#685d7a;line-height:1.6;margin:0}.adventure{background:linear-gradient(180deg,#fff 0%,#fff8ec 100%)}.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;max-width:1120px;margin:auto}.feature{border-radius:24px;padding:20px;background:white;box-shadow:var(--shadow);border:1px solid #f1eafa;min-height:205px;position:relative;overflow:hidden}.feature:after{content:"";position:absolute;width:115px;height:115px;border-radius:50%;right:-34px;top:-37px;background:var(--tint,#f5eaff);opacity:.8}.feature .emoji{font-size:43px;position:relative;z-index:1}.feature h3{color:var(--purple);margin:9px 0 5px;font-size:20px}.feature p{margin:0;color:#665b78;line-height:1.5;font-size:14px}.tag{display:inline-block;margin-top:13px;padding:5px 11px;border-radius:999px;background:#e6f8ec;color:#147743;font-size:12px;font-weight:900}.learning{background:linear-gradient(135deg,#d8f6df,#f1ffe8 45%,#d8f4ff);overflow:hidden}.learning:before{content:"🌳       ☁️             🌴        🌈";position:absolute;top:8px;left:0;right:0;text-align:center;font-size:35px;opacity:.45;pointer-events:none}.age-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;max-width:1120px;margin:auto}.age-card{background:#ffffffed;border-radius:25px;padding:22px;box-shadow:var(--shadow);border:3px solid #fff;display:flex;flex-direction:column;gap:9px}.age-art{height:130px;border-radius:19px;display:grid;place-items:center;font-size:70px;background:linear-gradient(135deg,#ffe3a6,#fff2d8)}.age-card:nth-child(2) .age-art{background:linear-gradient(135deg,#c8edff,#eee4ff)}.age-card:nth-child(3) .age-art{background:linear-gradient(135deg,#e8d9ff,#d8f6eb)}.age-card h3{margin:2px 0;color:var(--purple);font-size:21px}.age-card p{color:#625675;font-size:14px;line-height:1.5;margin:0}.age-card button{margin-top:auto;align-self:flex-start;border:0;border-radius:999px;background:var(--purple);color:white;padding:11px 16px;font-weight:850}.path{background:#fff9ef}.path-wrap{max-width:980px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.path-panel,.lesson-preview{background:white;border-radius:24px;padding:23px;box-shadow:var(--shadow)}.path-panel h3,.lesson-preview h3{color:var(--purple);margin-top:0}.path-step{display:flex;gap:13px;padding:13px 0;border-bottom:1px solid #eee8f5;align-items:center}.step-num{width:36px;height:36px;flex:0 0 36px;border-radius:50%;display:grid;place-items:center;background:#efe5ff;color:var(--purple);font-weight:950}.path-step strong{display:block}.path-step small{color:#716782}.lesson-pic{height:180px;border-radius:18px;background:linear-gradient(135deg,#dff8e9,#e5e5ff);display:grid;place-items:center;font-size:82px;margin-bottom:15px}.voice-btn{border:0;background:#e9f8ee;color:#176a3d;padding:12px 16px;border-radius:999px;font-weight:900}.illustration-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1120px;margin:auto}.illustration{background:white;border:1px solid #f0e9f6;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}.illustration-art{min-height:120px;display:grid;place-items:center;font-size:62px;background:linear-gradient(135deg,#ffe5ec,#e7e0ff)}.illustration:nth-child(2) .illustration-art{background:linear-gradient(135deg,#fff1bf,#d8f4ff)}.illustration:nth-child(3) .illustration-art{background:linear-gradient(135deg,#dff8e5,#e5ddff)}.illustration:nth-child(4) .illustration-art{background:linear-gradient(135deg,#d9efff,#ffe3c4)}.illustration div:last-child{padding:13px}.illustration h3{font-size:16px;color:var(--purple);margin:0 0 5px}.illustration p{font-size:13px;color:#716782;margin:0;line-height:1.4}.free-cartoon{background:linear-gradient(120deg,#fff1c7,#ffe5f1)}.cartoon-panel{max-width:1000px;margin:auto;background:#fff;border-radius:25px;padding:24px;display:grid;grid-template-columns:170px 1fr auto;gap:20px;align-items:center;box-shadow:var(--shadow)}.cartoon-poster{height:130px;border-radius:18px;display:grid;place-items:center;font-size:65px;background:linear-gradient(135deg,#b9eaff,#f8d9ff)}.cartoon-panel h3{margin:0 0 7px;color:var(--purple)}.cartoon-panel p{margin:0;color:#6b607b;line-height:1.5}.cartoon-panel button{border:0;background:#159451;color:#fff;border-radius:999px;padding:13px 17px;font-weight:900}.naija{background:linear-gradient(120deg,#e4f8e9,#fff 45%,#e4f8e9);text-align:center}.naija-flag{display:inline-flex;width:56px;height:34px;border:1px solid #ddd;border-radius:5px;overflow:hidden;vertical-align:middle;margin-left:8px}.naija-flag i{flex:1;background:#078847}.naija-flag i:nth-child(2){background:#fff}.naija h2{color:#087b43}.naija p{max-width:720px;margin:0 auto;color:#4c6657;line-height:1.6}.footer{background:#29104e;color:white;padding:35px clamp(16px,4vw,55px);display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}.footer h3{margin-top:0}.footer p,.footer a{color:#e3d9f5;font-size:14px;line-height:1.7}.footer-links{display:grid;gap:7px}.copyright{grid-column:1/-1;border-top:1px solid #ffffff2c;padding-top:15px;color:#cbbde1;font-size:12px}
+.page{display:none;min-height:60vh}.page.active{display:block}.subhero{padding:40px 18px;text-align:center;background:linear-gradient(135deg,#fff0c7,#f4eaff,#dff7ee)}.subhero h1{color:var(--purple);font-size:clamp(32px,5vw,48px);margin:0 0 8px}.subhero p{color:#675a7b}.content-wrap{max-width:1080px;margin:auto;padding:35px 18px}.subject-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.subject-card{border:0;border-radius:20px;background:#fff;box-shadow:var(--shadow);padding:20px;text-align:left}.subject-card .emoji{font-size:38px}.subject-card strong{display:block;color:var(--purple);margin:8px 0}.subject-card small{color:#716782;line-height:1.4}.quiz-box{max-width:650px;margin:25px auto;background:white;border-radius:24px;padding:25px;box-shadow:var(--shadow)}.quiz-box h3{color:var(--purple)}.quiz-options{display:grid;gap:10px}.quiz-options button{border:2px solid #eee5f7;background:#fff;border-radius:14px;padding:13px;font-weight:800;color:#39245c}.quiz-options button.correct{background:#dff8e7;border-color:#36a76a}.quiz-options button.wrong{background:#ffe4e4;border-color:#db6b6b}.feedback{min-height:28px;font-weight:850}.progress{height:10px;background:#eee8f5;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,#37bd7c,#a6d84c);width:0}.premium-box{max-width:650px;margin:30px auto;background:#fff;border-radius:24px;padding:25px;box-shadow:var(--shadow);text-align:center}.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}.price{padding:18px;border-radius:18px;background:#f6efff}.price strong{font-size:25px;color:var(--purple);display:block}.parent-note{background:#fff5d9;border-radius:16px;padding:15px;color:#6a4d12;font-size:13px;line-height:1.5}.modal{position:fixed;inset:0;background:#1e103dcc;z-index:50;display:none;place-items:center;padding:18px}.modal.open{display:grid}.modal-card{background:#fff;border-radius:24px;max-width:440px;width:100%;padding:25px;text-align:center}.modal-card h2{color:var(--purple)}.close{float:right;border:0;background:#f0e9f7;border-radius:50%;width:35px;height:35px;font-size:20px}.muted{color:#726783;font-size:13px;line-height:1.5}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#29104e;color:#fff;padding:12px 18px;border-radius:999px;display:none;z-index:60;font-size:13px}.toast.show{display:block}
+@media(max-width:850px){.nav{display:none;position:absolute;top:65px;left:10px;right:10px;background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:10px;flex-wrap:wrap}.nav.open{display:flex}.nav button{flex:1}.menu-toggle{display:block}.parent-btn{display:none}.feature-grid{grid-template-columns:repeat(2,1fr)}.illustration-grid{grid-template-columns:repeat(2,1fr)}.footer{grid-template-columns:1fr 1fr}.footer>div:first-child{grid-column:1/-1}}
+@media(max-width:580px){.hero{min-height:560px;background-position:53% center}.hero h1{font-size:44px}.feature-grid,.age-grid,.subject-grid{grid-template-columns:1fr 1fr}.path-wrap{grid-template-columns:1fr}.cartoon-panel{grid-template-columns:100px 1fr}.cartoon-panel button{grid-column:1/-1}.cartoon-poster{height:100px;font-size:48px}.footer{grid-template-columns:1fr}.footer>div:first-child{grid-column:auto}.copyright{grid-column:auto}.section{padding-top:40px;padding-bottom:40px}.age-card{padding:13px}.age-art{height:100px;font-size:52px}.price-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<header>
-<div class="logo">🌟 GISTAKIDS</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#learning">Learning</a>
-<a href="#cartoons">Cartoons</a>
-<a href="#stories">Stories</a>
-<a href="#games">Games</a>
-<a href="#parents">Parents</a>
-</nav>
+<header class="topbar">
+  <a class="brand" href="#home" onclick="showPage('home');return false"><span class="brand-mark">🌟</span><span>GISTA<span style="color:#f28b24">K</span>IDS</span></a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+  <nav class="nav" id="nav">
+    <button class="active" data-page="home" onclick="showPage('home')">⌂ Home</button>
+    <button data-page="cartoons" onclick="showPage('cartoons')">▶ Cartoons</button>
+    <button data-page="learning" onclick="showPage('learning')">🎓 Learning</button>
+    <button data-page="games" onclick="showPage('games')">🎮 Games</button>
+    <button data-page="stories" onclick="showPage('stories')">📚 Stories</button>
+    <button data-page="parents" onclick="showPage('parents')">👨‍👩‍👧 Parents</button>
+  </nav>
+  <button class="parent-btn" onclick="showPage('parents')">Parents' Hub</button>
 </header>
-
 <main>
-
-<div class="hero" id="home">
-<h1>Welcome to GISTAKIDS!</h1>
-<p>Imagine. Explore. Discover.</p>
-<p><strong>Where Entertainment Meets Education.</strong></p>
-<p>A World of Fun and Learning 🌍</p>
-<a class="btn" href="#learning">Explore Learning Hub</a>
-<a class="btn" href="#cartoons">Watch Our Cartoons</a>
+<div class="page active" id="home">
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">🌍 A world of fun, discovery and learning</span>
+      <h1>Welcome to<br><span>GISTAKIDS!</span></h1>
+      <p>Imagine. Explore. Discover.<br>Where entertainment meets education.</p>
+      <div class="hero-actions"><button class="gold-btn" onclick="showPage('cartoons')">▶ Watch Cartoons — FREE</button><button class="glass-btn" onclick="showPage('learning')">🎓 Explore Learning</button></div>
+      <p class="hero-note">Original adventures • Meaningful learning • Made for curious minds</p>
+    </div>
+  </section>
+  <section class="section adventure">
+    <div class="section-heading"><span class="kicker">Choose your adventure</span><h2>Something wonderful is waiting!</h2><p>Explore stories, discover new ideas and learn through play.</p></div>
+    <div class="feature-grid">
+      <article class="feature" style="--tint:#ffe0ed"><div class="emoji">🎬</div><h3>Cartoon Theatre</h3><p>Original GISTAKIDS adventures for the whole family.</p><span class="tag">FREE FOR EVERYONE</span></article>
+      <article class="feature" style="--tint:#dceaff"><div class="emoji">📚</div><h3>Learning Adventures</h3><p>Step-by-step learning paths with illustrated lessons.</p><span class="tag" style="background:#f0e5ff;color:#5728a5">PREMIUM</span></article>
+      <article class="feature" style="--tint:#fff0c8"><div class="emoji">🎙️</div><h3>Voice Learning</h3><p>Listen to friendly instructions and learn without needing to read.</p><span class="tag" style="background:#f0e5ff;color:#5728a5">PREMIUM</span></article>
+      <article class="feature" style="--tint:#d9f6e8"><div class="emoji">🎮</div><h3>Play & Learn</h3><p>Educational games, puzzles and interactive quizzes.</p><span class="tag" style="background:#f0e5ff;color:#5728a5">PREMIUM</span></article>
+      <article class="feature" style="--tint:#eee2ff"><div class="emoji">📖</div><h3>Storyland</h3><p>Beautifully illustrated stories with read-along narration.</p><span class="tag" style="background:#f0e5ff;color:#5728a5">PREMIUM</span></article>
+      <article class="feature" style="--tint:#ffe0f2"><div class="emoji">🎵</div><h3>Music Corner</h3><p>Songs, rhymes and joyful learning experiences.</p><span class="tag" style="background:#f0e5ff;color:#5728a5">PREMIUM</span></article>
+    </div>
+  </section>
+  <section class="section learning">
+    <div class="section-heading"><span class="kicker">Learning for every age</span><h2>Every child has a path to discover</h2><p>Age-appropriate activities designed to grow with your child.</p></div>
+    <div class="age-grid">
+      <article class="age-card"><div class="age-art">🧒🏽🔢</div><h3>Little Explorers</h3><p><b>Ages 2–4</b></p><p>Voice-guided activities, colours, shapes, sounds and numbers.</p><button onclick="startAge('2-4')">Explore this path →</button></article>
+      <article class="age-card"><div class="age-art">👧🏽📚</div><h3>Young Discoverers</h3><p><b>Ages 5–8</b></p><p>Step-by-step reading, mathematics, science and interactive quizzes.</p><button onclick="startAge('5-8')">Explore this path →</button></article>
+      <article class="age-card"><div class="age-art">🧑🏽‍🚀🔬</div><h3>Future Leaders</h3><p><b>Ages 9–12</b></p><p>Advanced lessons, projects, problem-solving and real-world discovery.</p><button onclick="startAge('9-12')">Explore this path →</button></article>
+    </div>
+  </section>
+  <section class="section path">
+    <div class="section-heading"><span class="kicker">A better way to learn</span><h2>One step at a time</h2><p>Children build understanding through a clear sequence: discover, practise, play and celebrate.</p></div>
+    <div class="path-wrap"><div class="path-panel"><h3>Example learning journey</h3><div class="path-step"><span class="step-num">1</span><div><strong>Discover the idea</strong><small>Illustrated introduction and friendly voice guide</small></div></div><div class="path-step"><span class="step-num">2</span><div><strong>Watch and listen</strong><small>See examples explained in simple language</small></div></div><div class="path-step"><span class="step-num">3</span><div><strong>Try an activity</strong><small>Touch, match, count, sort or answer</small></div></div><div class="path-step"><span class="step-num">4</span><div><strong>Check your learning</strong><small>Short quiz and encouraging feedback</small></div></div><div class="path-step"><span class="step-num">5</span><div><strong>Celebrate progress</strong><small>Complete the lesson and unlock the next step</small></div></div></div><div class="lesson-preview"><div class="lesson-pic">🍎➕🍎</div><h3>Maths: Let's learn addition!</h3><p class="muted">Every lesson will have its own illustration, spoken instructions and activity. This sample demonstrates the planned format.</p><button class="voice-btn" onclick="speak('Hello, learner! Welcome to addition. Addition means putting things together. Two apples and one more apple make three apples.')">🔊 Listen to sample lesson</button></div></div>
+  </section>
+  <section class="section">
+    <div class="section-heading"><span class="kicker">A picture for every lesson</span><h2>See it. Hear it. Understand it.</h2><p>We want children to learn with relevant illustrations, not walls of text.</p></div>
+    <div class="illustration-grid"><article class="illustration"><div class="illustration-art">🔤🌈</div><div><h3>Letters & sounds</h3><p>Recognise letters and hear their sounds.</p></div></article><article class="illustration"><div class="illustration-art">🐘🍌</div><div><h3>Animals & nature</h3><p>Explore living things and their habitats.</p></div></article><article class="illustration"><div class="illustration-art">🔢⭐</div><div><h3>Numbers & patterns</h3><p>Build early maths skills through play.</p></div></article><article class="illustration"><div class="illustration-art">🧪🪐</div><div><h3>Science discovery</h3><p>Ask questions and investigate the world.</p></div></article></div>
+  </section>
+  <section class="section naija"><h2>Proudly Nigerian <span class="naija-flag"><i></i><i></i><i></i></span></h2><p>Supporting Nigerian developers. Built with Nigerian creativity and talent, for children everywhere. Our African inspiration is part of our story; our learning ambitions are global.</p></section>
 </div>
-
-<section class="learning" id="learning">
-<h2>🎓 GISTAKIDS LEARNING HUB</h2>
-<p class="intro"><strong>More than entertainment. A world of knowledge!</strong><br>
-Helping children learn, grow and discover through engaging educational experiences.</p>
-
-<h3>Choose Your Learning Age Group</h3>
-<div style="margin:20px 0">
-<span class="age">Ages 2–4</span>
-<span class="age">Ages 5–8</span>
-<span class="age">Ages 9–12</span>
-</div>
-
-<div class="grid">
-<div class="card"><div class="emoji">🔤</div><h3>Language & Literacy</h3><p>Alphabet, phonics, spelling, vocabulary and reading.</p></div>
-<div class="card"><div class="emoji">🔢</div><h3>Mathematics</h3><p>Counting, addition, subtraction, shapes and patterns.</p></div>
-<div class="card"><div class="emoji">🔬</div><h3>Science & Discovery</h3><p>Animals, plants, nature, space and the human body.</p></div>
-<div class="card"><div class="emoji">🌍</div><h3>Culture & Geography</h3><p>African heritage, world cultures, countries and history.</p></div>
-<div class="card"><div class="emoji">❤️</div><h3>Life Skills</h3><p>Kindness, confidence, teamwork and responsibility.</p></div>
-<div class="card"><div class="emoji">🎨</div><h3>Creative Arts</h3><p>Drawing, colouring, music and imagination.</p></div>
-</div>
-</section>
-
-<section id="cartoons">
-<h2>🎬 Cartoon Theatre</h2>
-<p class="intro">Original adventures featuring Leo and Friends.</p>
-<div class="episode">
-<div class="emoji">🦁 🐢 🐒 👧🏽 👦🏽</div>
-<h3>The Mystery of the Missing Golden Seed</h3>
-<p>Episode 1 – Friendship, teamwork and discovery.</p>
-<p><strong>Coming soon!</strong></p>
-</div>
-</section>
-
-<section id="stories">
-<h2>📚 Storyland</h2>
-<p class="intro">Stories that entertain, inspire and teach valuable lessons.</p>
-<div class="grid">
-<div class="card">📖<h3>Adventure Stories</h3><p>Discover wonderful new worlds.</p></div>
-<div class="card">⭐<h3>Life Lessons</h3><p>Learn kindness, courage and friendship.</p></div>
-</div>
-</section>
-
-<section id="games">
-<h2>🎮 Educational Games</h2>
-<p class="intro">Learning becomes exciting when children play!</p>
-<div class="grid">
-<div class="card">🔢<h3>Number Challenge</h3><p>Practise counting and basic maths.</p></div>
-<div class="card">🔷<h3>Shape Explorer</h3><p>Discover colours and shapes.</p></div>
-<div class="card">🔤<h3>Word Builder</h3><p>Explore letters and simple words.</p></div>
-</div>
-</section>
-
-<section id="music">
-<h2>🎵 GISTAKIDS Music</h2>
-<p class="intro">Educational songs, nursery rhymes and joyful learning.</p>
-<div class="card"><div class="emoji">🎶</div><h3>Sing, Dance and Learn</h3><p>Original music coming soon.</p></div>
-</section>
-
-<section id="parents">
-<h2>👨‍👩‍👧 Parents' Hub</h2>
-<p class="intro">Helping parents support their children's learning journey.</p>
-<div class="card">
-<h3>Our Promise to Parents</h3>
-<p>Age-appropriate educational content, child-friendly experiences and privacy-conscious design.</p>
-</div>
-</section>
-
+<div class="page" id="cartoons"><div class="subhero"><h1>🎬 Cartoon Theatre</h1><p>Our original cartoon adventures are free for everyone.</p></div><div class="content-wrap"><article class="cartoon-panel"><div class="cartoon-poster">🦁🐢🐒</div><div><h3>Leo and Friends: The Golden Seed</h3><p>A story about friendship, curiosity and working together. Episodes will appear here as they are produced and published.</p><span class="tag">FREE ACCESS</span></div><button onclick="notify('Cartoon episodes will be added here when ready.')">View episodes</button></article><p class="muted" style="text-align:center;margin-top:20px">This prototype does not yet stream video. We will connect our video library during the content-platform stage.</p></div></div>
+<div class="page" id="learning"><div class="subhero"><h1>🎓 Learning Adventures</h1><p>Choose an age group and follow a learning journey, one step at a time.</p></div><div class="content-wrap"><div class="age-grid"><article class="age-card"><div class="age-art">🧒🏽🔢</div><h3>Little Explorers</h3><p>Ages 2–4 · Voice-led discovery</p><button onclick="startAge('2-4')">Choose age group</button></article><article class="age-card"><div class="age-art">👧🏽📚</div><h3>Young Discoverers</h3><p>Ages 5–8 · Guided learning</p><button onclick="startAge('5-8')">Choose age group</button></article><article class="age-card"><div class="age-art">🧑🏽‍🚀</div><h3>Future Leaders</h3><p>Ages 9–12 · Challenges and projects</p><button onclick="startAge('9-12')">Choose age group</button></article></div><div id="path-detail" class="quiz-box" style="display:none"><h3 id="path-title">Your learning path</h3><p id="path-description" class="muted"></p><div id="path-steps"></div><div class="progress"><span id="path-progress"></span></div><p id="path-count" class="muted"></p><button class="primary" onclick="openLesson()">Open sample activity</button></div><div id="lesson" class="quiz-box" style="display:none"><div class="lesson-pic" id="lesson-art">🍎➕🍎</div><h3 id="lesson-title">Let's learn!</h3><p id="lesson-question">What is 2 + 1?</p><button class="voice-btn" onclick="readLesson()">🔊 Hear instructions</button><div class="quiz-options" id="lesson-options" style="margin-top:15px"></div><p class="feedback" id="lesson-feedback" aria-live="polite"></p><p class="muted" id="lesson-score">Try the activity.</p></div></div></div>
+<div class="page" id="games"><div class="subhero"><h1>🎮 Play & Learn</h1><p>Games that make thinking, exploring and practising fun.</p></div><div class="content-wrap"><div class="premium-box"><div style="font-size:60px">🧩🎨🔢</div><h2>Educational Games</h2><p class="muted">Matching, sorting, number challenges and puzzles are planned for the premium library.</p><button class="primary" onclick="showPremium()">Explore Premium</button></div></div></div>
+<div class="page" id="stories"><div class="subhero"><h1>📚 Storyland</h1><p>Illustrated stories, read-along adventures and meaningful lessons.</p></div><div class="content-wrap"><div class="illustration-grid"><article class="illustration"><div class="illustration-art">🐢🌱</div><div><h3>The Kind Tortoise</h3><p>A story about kindness and patience.</p></div></article><article class="illustration"><div class="illustration-art">🐒🤝🦁</div><div><h3>Friends Work Together</h3><p>A story about teamwork.</p></div></article></div><div class="premium-box"><h2>Storyland Premium</h2><p class="muted">Full illustrated story library and narrated read-along experiences.</p><button class="primary" onclick="showPremium()">Explore Premium</button></div></div></div>
+<div class="page" id="parents"><div class="subhero"><h1>👨‍👩‍👧 Parents' Hub</h1><p>A parent-first space for safety, learning progress and membership.</p></div><div class="content-wrap"><div class="premium-box"><h2>GISTAKIDS Premium</h2><p class="muted">The cartoon library remains free. Premium unlocks learning paths, voice-guided lessons, educational games, Storyland, Music Corner and eligible offline downloads.</p><div class="price-grid"><div class="price"><small>Monthly</small><strong>₦1,500</strong><small>30 days</small></div><div class="price"><small>Annual</small><strong>₦12,000</strong><small>365 days</small></div></div><div class="parent-note">These are proposed prices. This prototype does not take payments, create accounts or verify subscriptions. Real billing will be added only after the secure parent-account and backend systems are built.</div><button class="primary" style="margin-top:18px" onclick="showPremium()">View membership details</button></div><div class="premium-box"><h2>Our promise to families</h2><p class="muted">Parent-managed profiles, age-appropriate experiences, privacy-conscious design and no open public profiles or child-to-child messaging.</p><p class="muted">Proudly Nigerian. Supporting Nigerian developers. Reaching children worldwide.</p></div></div></div>
 </main>
-
-<footer>
-<h2 style="color:#ffcf36">GISTAKIDS 🌟</h2>
-<p>Imagine. Explore. Discover.</p>
-<p>Where Entertainment Meets Education.</p>
-<p>Contact: gistakidsofficial@gmail.com</p>
-<p>© 2026 GISTAKIDS. All rights reserved.</p>
-</footer>
-</body>
-</html>
+<footer class="footer"><div><h3>🌟 GISTAKIDS</h3><p>Imagine. Explore. Discover.<br>Entertainment meets education.</p><p>Proudly Nigerian 🇳🇬<br>Support Nigerian developers.</p></div><div><h3>Explore</h3><div class="footer-links"><a href="#cartoons" onclick="showPage('cartoons');return false">Free Cartoons</a><a href="#learning" onclick="showPage('learning');return false">Learning Adventures</a><a href="#stories" onclick="showPage('stories');return false">Storyland</a></div></div><div><h3>For Parents</h3><div class="footer-links"><a href="#parents" onclick="showPage('parents');return false">Parents' Hub</a><a href="mailto:gistakidsofficial@gmail.com">Contact us</a></div></div><div class="copyright">© 2026 GISTAKIDS. All rights reserved. Prototype preview — features marked as planned are not yet connected to live services.</div></footer>
+<div class="modal" id="premium-modal" role="dialog" aria-modal="true" aria-labelledby="premium-title"><div class="modal-card"><button class="close" onclick="closePremium()" aria-label="Close">×</button><div style="font-size:52px">⭐</div><h2 id="premium-title">GISTAKIDS Premium</h2><p>Unlock guided learning paths, voice-led activities, games, illustrated stories, music and premium offline downloads.</p><div class="price-grid"><div class="price"><small>Monthly</small><strong>₦1,500</strong></div><div class="price"><small>Annual</small><strong>₦12,000</strong></div></div><p class="muted">This is a design preview only. No payment will be requested or processed.</p><button class="primary" onclick="closePremium()">Got it</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const pages=['home','cartoons','learning','games','stories','parents'];
+function showPage(id){pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('nav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});}
+function toggleMenu(){document.getElementById('nav').classList.toggle('open')}
+function showPremium(){document.getElementById('premium-modal').classList.add('open')}
+function closePremium(){document.getElementById('premium-modal').classList.remove('open')}
+function notify(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3200)}
+function speak(text){if(!('speechSynthesis'in window)){notify('Voice playback is not supported by this browser.');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-NG';u.rate=.88;u.pitch=1.05;speechSynthesis.speak(u)}
+let chosenAge='5-8',quizAnswered=false;
+const paths={'2-4':{title:'Little Explorers',desc:'A gentle, voice-guided introduction to colours, shapes and counting.',steps:['Meet the colours','Find the shapes','Count objects','Celebrate what you learned'],question:'Which group has three stars?',art:'⭐ ⭐ ⭐',options:['⭐ ⭐','⭐ ⭐ ⭐','⭐ ⭐ ⭐ ⭐'],correct:1,voice:'Look carefully. Which group has three stars? Tap the group with three stars.'},'5-8':{title:'Young Discoverers',desc:'Build strong foundations through illustrated lessons and short activities.',steps:['Meet the numbers','Count and compare','Discover addition','Try a number challenge'],question:'What is 2 + 3?',art:'🍎🍎 + 🍎🍎🍎',options:['4','5','6'],correct:1,voice:'Let us add two apples and three apples. What is two plus three?'},'9-12':{title:'Future Leaders',desc:'Explore bigger questions, reasoning and practical problem-solving.',steps:['Explore number patterns','Understand multiplication','Solve word problems','Complete a challenge'],question:'A class has 4 groups of 6 learners. How many learners are there?',art:'👩🏽‍🎓 × 4 groups',options:['10','20','24'],correct:2,voice:'A class has four groups, with six learners in each group. How many learners are there altogether?'}};
+function startAge(age){chosenAge=age;showPage('learning');const p=paths[age];document.getElementById('path-detail').style.display='block';document.getElementById('lesson').style.display='none';document.getElementById('path-title').textContent=p.title+' Learning Path';document.getElementById('path-description').textContent=p.desc;document.getElementById('path-steps').innerHTML=p.steps.map((s,i)=>`<div class="path-step"><span class="step-num">${i+1}</span><div><strong>${s}</strong><small>${i===0?'Illustrated introduction':i===1?'Listen and explore':i===2?'Try an activity':'Short review and encouragement'}</small></div></div>`).join('');document.getElementById('path-progress').style.width='0%';document.getElementById('path-count').textContent='0 of '+p.steps.length+' steps completed';document.getElementById('path-detail').scrollIntoView({behavior:'smooth',block:'start'});}
+function openLesson(){const p=paths[chosenAge];document.getElementById('lesson').style.display='block';document.getElementById('lesson-title').textContent=p.title+' — Sample activity';document.getElementById('lesson-art').textContent=p.art;document.getElementById('lesson-question').textContent=p.question;document.getElementById('lesson-options').innerHTML=p.options.map((o,i)=>`<button onclick="answer(${i})">${o}</button>`).join('');document.getElementById('lesson-feedback').textContent='';document.getElementById('lesson-score').textContent='Choose your answer.';quizAnswered=false;document.getElementById('lesson').scrollIntoView({behavior:'smooth',block:'start'});}
+function readLesson(){speak(paths[chosenAge].voice)}
+function answer(i){if(quizAnswered)return;quizAnswered=true;const p=paths[chosenAge],buttons=[...document.querySelectorAll('#lesson-options button')];buttons.forEach((b,n)=>{b.disabled=true;if(n===p.correct)b.classList.add('correct')});if(i===p.correct){document.getElementById('lesson-feedback').textContent='🎉 Wonderful work! That is correct.';document.getElementById('lesson-score').textContent='Sample activity completed. Your learning journey continues!';document.getElementById('path-progress').style.width='25%';document.getElementById('path-count').textContent='1 of '+p.steps.length+' steps completed (sample only)';speak('Wonderful work! That is correct. You completed this sample activity.')}else{buttons[i].classList.add('wrong');document.getElementById('lesson-feedback').textContent='Good try! Look at the highlighted answer and try to understand why.';document.getElementById('lesson-score').textContent='You can practise again.';speak('Good try. Let us look at the correct answer together.')}}
+function startAgeFromHash(){const age=location.hash.match(/age=(2-4|5-8|9-12)/);if(age)startAge(age[1])}
+window.addEventListener('hashchange',startAgeFromHash);document.addEventListener('keydown',e=>{if(e.key==='Escape')closePremium()});
+</script>
+</body></html>
